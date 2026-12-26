@@ -30,8 +30,6 @@ https://github.com/user-attachments/assets/2599a1e4-3731-491a-b677-fdcb05a1555d
 
 
 
-https://github.com/user-attachments/assets/29ef3298-0c6e-4d74-a36c-c3d06cdc1149
-
 
 1. Dev Server Setup
 Installed required packages.
